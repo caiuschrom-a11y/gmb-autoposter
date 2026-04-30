@@ -1,0 +1,18 @@
+business_name: Acme Plumbing
+business_type: plumbing
+booking_url: https://acme-plumbing.example.com/book
+
+# Per-business OAuth token (refresh manually for v0; v1 auto-refreshes)
+account_id: "1234567890"
+location_id: "9876543210"
+oauth_token: "ya29.a0..."
+
+# Optional: rotate hints across the week
+weekly_hints:
+  monday: "weekly maintenance reminder"
+  tuesday: "DIY warning of the week"
+  wednesday: "service spotlight"
+  thursday: "team intro / behind the scenes"
+  friday: "weekend availability + emergency line"
+  saturday: "after-hours emergency reminder"
+  sunday: "weekly recap / completed jobs"

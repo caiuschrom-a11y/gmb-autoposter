@@ -1,0 +1,32 @@
+[project]
+name = "gmb-autoposter"
+version = "0.1.0"
+description = "Daily Google Business Profile (GMB) post generator + scheduler for SMBs. Qwen-powered. $99/mo per business."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.9.0",
+    "openai>=1.55.0",
+    "google-auth>=2.35.0",
+    "google-auth-oauthlib>=1.2.0",
+    "google-auth-httplib2>=0.2.0",
+    "google-api-python-client>=2.149.0",
+    "click>=8.1.0",
+    "pyyaml>=6.0.0",
+    "tenacity>=9.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+gmbposter = "src.cli:cli"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
